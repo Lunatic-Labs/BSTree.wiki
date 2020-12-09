@@ -1,0 +1,3 @@
+The Problem that this project solves
+
+This project is one that was created by me that helps solve the problem that is that there is no default data structure for a Binary Search Tree in C++, and in this one that I created lets you customize and helps you to understand what goes on behind the scenes in the data structure that is a Binary Search Tree. This Project would be one that you could easily use and plug into another project, and help that project become more time efficient, if one is looking to do binary searches.
