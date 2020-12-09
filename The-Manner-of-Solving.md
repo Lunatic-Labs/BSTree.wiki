@@ -1,5 +1,7 @@
-How this project solved this problem
+### How this project solved this problem
+
 The problem of needing a binary search tree was solved with this project, as it is a way to implement a binary search tree in C++. 
+
 Features:
 
 BSTree:
