@@ -20,13 +20,19 @@ BSTree:
 > Postprint - a function that will do a post-order print of the Tree. 
 
 AVLTree:
-AVLInsert - a function that will insert a value into the tree, taking into account the AVL balancing of the Tree.
-ComputeACE - a function that will compute the ACE value of the tree.
-rebalance - a function that rebalances the AVL Tree.
-L_rotate - a function that does a single left rotate on a specified part of the Tree.
-R_rotate - a function that does a single right rotate on a specified part of the Tree.
-LR_rotate - a function that does a left-right rotate on a specified part of the Tree.
-RL_rotate - a function that does a right-left rotate on a specified part of the Tree.
+> AVLInsert - a function that will insert a value into the tree, taking into account the AVL balancing of the Tree.
+
+> ComputeACE - a function that will compute the ACE value of the tree.
+
+> rebalance - a function that rebalances the AVL Tree.
+
+> L_rotate - a function that does a single left rotate on a specified part of the Tree.
+
+> R_rotate - a function that does a single right rotate on a specified part of the Tree.
+
+> LR_rotate - a function that does a left-right rotate on a specified part of the Tree.
+
+> RL_rotate - a function that does a right-left rotate on a specified part of the Tree.
 
 
 
