@@ -15,6 +15,7 @@ This file also contains all of the functions for the rotations and updates onto 
 The files called BSTree are ones that contain the same functions as the BSTreeNode files, but
 in the BSTree files, you can tell that all of the functions contain something that looks like this -
 > theTree->Insert(data); 
+
 This just calls Insert on the root node of the Tree, calling the function in BSTreeNode called Insert. 
 This is how I went about all of the functions and features of this project, all of the "dirty work" 
 taking place at the node level instead of the whole tree level. 
