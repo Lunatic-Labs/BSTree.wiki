@@ -4,12 +4,19 @@ Features:
 
 BSTree:
 > Insert - a function that inserts a value into the Tree.
+
 > Search - a function that searches the Tree for a certain value.
+
 > Size - a function that returns the size of the Tree.
+
 > Clear - a function that completely clears the Tree of all values.
+
 > isEmpty - a function that returns a boolean value, true if the Tree is empty, false if the Tree is not. 
+
 > Print - a function that will do an in-order print of the Tree.
+
 > Preprint - a function that will do a pre-order print of the Tree.
+
 > Postprint - a function that will do a post-order print of the Tree. 
 
 AVLTree:
